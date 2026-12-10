@@ -1,0 +1,233 @@
+{
+  "team": {
+    "name": "Hangvető",
+    "identifier": "https://www.hangveto.hu/"
+  },
+  "workflow": {
+    "name": "D7.1 Spatial-acoustic acquisition protocols and data",
+    "identifier": ""
+  },
+  "object": {
+    "category": "building_part",
+    "name": "Bell tower of Tyniec Abbey (test)",
+    "identifier": "",
+    "inventory_number": "",
+    "type": {
+      "name": "bell tower",
+      "identifier": "https://www.wikidata.org/wiki/Q200334"
+    },
+    "use": {
+      "name": "",
+      "identifier": ""
+    },
+    "note": "Test data",
+    "materials": [
+      {
+        "name": "limestone",
+        "identifier": "https://www.wikidata.org/wiki/Q23757"
+      }
+    ],
+    "dimensions": [
+      {
+        "type": {
+          "name": "height",
+          "identifier": "https://www.wikidata.org/wiki/Q208826"
+        },
+        "value": 25,
+        "unit": {
+          "name": "metre",
+          "identifier": "https://www.wikidata.org/wiki/Q11573"
+        }
+      }
+    ],
+    "location": {
+      "name": "Tyniec",
+      "geonames": "https://sws.geonames.org/3094802/",
+      "lat": 50.0189,
+      "long": 19.8022
+    },
+    "part_of": {
+      "category": "building",
+      "name": "Tyniec Abbey",
+      "identifier": "",
+      "type": {
+        "name": "church building",
+        "identifier": "https://www.wikidata.org/wiki/Q16970"
+      },
+      "use": {
+        "name": "concert hall",
+        "identifier": "https://www.wikidata.org/wiki/Q1060829"
+      },
+      "part_of": {
+        "category": "site",
+        "name": "Tyniec hill (test)",
+        "identifier": "",
+        "type": {
+          "name": "hill",
+          "identifier": "https://www.wikidata.org/wiki/Q54050"
+        }
+      }
+    },
+    "production": {
+      "date": "1700",
+      "place": {
+        "name": "",
+        "geonames": ""
+      },
+      "actors": []
+    }
+  },
+  "rights": {
+    "holder": "PlaceMUS XR",
+    "license": "CC BY 4.0"
+  },
+  "acquisition": {
+    "date": "2026-04-22",
+    "place": {
+      "name": "Tyniec",
+      "geonames": "https://sws.geonames.org/3094802/",
+      "lat": 50.0189,
+      "long": 19.8022
+    },
+    "actors": [
+      {
+        "name": "Test operator",
+        "task": {
+          "name": "",
+          "identifier": ""
+        },
+        "identifier": ""
+      }
+    ],
+    "techniques": [
+      {
+        "name": "3D scanning",
+        "identifier": "https://www.wikidata.org/wiki/Q94701573"
+      }
+    ],
+    "equipment": [
+      {
+        "name": "Test 3D scanner",
+        "type": {
+          "name": "3D scanner",
+          "identifier": "https://www.wikidata.org/wiki/Q1618071"
+        },
+        "identifier": ""
+      }
+    ],
+    "software": [
+      {
+        "name": "Test processing software",
+        "version": "1.0",
+        "identifier": ""
+      }
+    ],
+    "procedure": {
+      "name": "",
+      "identifier": ""
+    },
+    "report": {
+      "name": "",
+      "identifier": ""
+    },
+    "note": "Test acquisition."
+  },
+  "raw": [
+    {
+      "title": "Raw data (test)",
+      "type": {
+        "name": "",
+        "identifier": ""
+      },
+      "identifier": "",
+      "note": ""
+    }
+  ],
+  "master": {
+    "file": "bell_tower_tyniec_test.ply",
+    "title": "Bell tower of Tyniec Abbey (test)",
+    "identifier": "",
+    "type": {
+      "name": "polygon mesh",
+      "identifier": "https://www.wikidata.org/wiki/Q1154597"
+    },
+    "unit": "m",
+    "note": "",
+    "processing": {
+      "date": "",
+      "actors": [
+        {
+          "name": "Test operator",
+          "identifier": ""
+        }
+      ],
+      "techniques": [
+        {
+          "name": "",
+          "identifier": ""
+        }
+      ],
+      "software": [
+        {
+          "name": "",
+          "version": "",
+          "identifier": ""
+        }
+      ],
+      "report": {
+        "name": "",
+        "identifier": ""
+      },
+      "note": ""
+    }
+  },
+  "derived": [
+    {
+      "file": "",
+      "title": "",
+      "identifier": "",
+      "type": {
+        "name": "",
+        "identifier": ""
+      },
+      "use": {
+        "name": "",
+        "identifier": ""
+      },
+      "unit": "",
+      "note": "",
+      "processing": {
+        "date": "",
+        "actors": [
+          {
+            "name": "",
+            "task": {
+              "name": "",
+              "identifier": ""
+            },
+            "identifier": ""
+          }
+        ],
+        "techniques": [
+          {
+            "name": "",
+            "identifier": ""
+          }
+        ],
+        "software": [
+          {
+            "name": "",
+            "version": "",
+            "identifier": ""
+          }
+        ],
+        "parameters": "",
+        "report": {
+          "name": "",
+          "identifier": ""
+        },
+        "note": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "team": {
+    "name": "Hangvető",
+    "identifier": "https://www.hangveto.hu/"
+  },
+  "workflow": {
+    "name": "",
+    "identifier": ""
+  },
+  "score": {
+    "title": "Petite Suite",
+    "date": "1936",
+    "place": {
+      "name": "Budapest",
+      "type": {
+        "name": "",
+        "identifier": ""
+      },
+      "use": {
+        "name": "",
+        "identifier": ""
+      },
+      "identifier": "",
+      "geonames": "https://sws.geonames.org/3054643/",
+      "lat": 47.4979,
+      "long": 19.0402
+    },
+    "actors": [
+      {
+        "name": "Béla Bartók",
+        "task": {
+          "name": "",
+          "identifier": ""
+        },
+        "identifier": "https://www.wikidata.org/wiki/Q83326"
+      }
+    ],
+    "identifier": "",
+    "edition": {
+      "name": "Petite Suite (piano solo)",
+      "type": {
+        "name": "first edition",
+        "identifier": "https://www.wikidata.org/wiki/Q10898227"
+      },
+      "catalog_number": "",
+      "date": "1938",
+      "place": {
+        "name": "Vienna",
+        "geonames": "https://sws.geonames.org/2761369/",
+        "lat": null,
+        "long": null
+      },
+      "actors": [
+        {
+          "name": "Universal Edition",
+          "task": {
+            "name": "",
+            "identifier": ""
+          },
+          "identifier": "https://www.wikidata.org/wiki/Q569779"
+        }
+      ]
+    }
+  },
+  "performance": {
+    "title": "Bartók plays Bartók (side A)",
+    "date": "1941",
+    "place": {
+      "name": "Bartók's home, Riverdale, New York",
+      "type": {
+        "name": "",
+        "identifier": ""
+      },
+      "use": {
+        "name": "",
+        "identifier": ""
+      },
+      "identifier": "",
+      "geonames": "https://sws.geonames.org/5128581/",
+      "lat": null,
+      "long": null
+    },
+    "actors": [
+      {
+        "name": "Béla Bartók",
+        "identifier": "https://www.wikidata.org/wiki/Q83326",
+        "instrument": {
+          "type": {
+            "name": "piano",
+            "identifier": "https://www.wikidata.org/wiki/Q5994"
+          },
+          "name": "",
+          "identifier": ""
+        }
+      }
+    ],
+    "score_copy": {
+      "name": "Petite Suite, Universal Edition, copy used by Béla Bartók (test)",
+      "identifier": "",
+      "inventory_number": "TEST-BA-001",
+      "location": {
+        "name": "Bartók Archives, Budapest (test)",
+        "geonames": "https://sws.geonames.org/3054643/",
+        "lat": 47.4979,
+        "long": 19.0402
+      }
+    }
+  },
+  "recording": {
+    "title": "Bela Bartok Plays Bartok, side A",
+    "type": "studio",
+    "date": "1941",
+    "place": {
+      "name": "Bartók's home, Riverdale, New York",
+      "type": {
+        "name": "",
+        "identifier": ""
+      },
+      "use": {
+        "name": "",
+        "identifier": ""
+      },
+      "identifier": "",
+      "geonames": "https://sws.geonames.org/5128581/",
+      "lat": null,
+      "long": null
+    },
+    "actors": [
+      {
+        "name": "Donald H. Gabor",
+        "task": {
+          "name": "",
+          "identifier": ""
+        },
+        "identifier": ""
+      }
+    ],
+    "rights": {
+      "holder": "Continental Records",
+      "license": "All rights reserved"
+    },
+    "identifier": "",
+    "file_number": "lp_bela-bartok-plays-bartok_bla-bartok",
+    "edition": {
+      "name": "Bela Bartok Plays Bartok",
+      "type": {
+        "name": "LP record",
+        "identifier": "https://www.wikidata.org/wiki/Q841983"
+      },
+      "catalog_number": "CLP-1001",
+      "date": "1950",
+      "place": {
+        "name": "",
+        "geonames": "",
+        "lat": null,
+        "long": null
+      },
+      "actors": [
+        {
+          "name": "Continental Records",
+          "task": {
+            "name": "",
+            "identifier": ""
+          },
+          "identifier": ""
+        }
+      ]
+    }
+  },
+  "digitization": {
+    "carrier": {
+      "name": "Bela Bartok Plays Bartok (Continental CLP-1001), Boston Public Library copy",
+      "identifier": "",
+      "inventory_number": "",
+      "medium": {
+        "name": "LP record",
+        "identifier": "https://www.wikidata.org/wiki/Q841983"
+      },
+      "location": {
+        "name": "Boston Public Library",
+        "geonames": "",
+        "lat": null,
+        "long": null
+      },
+      "rights": {
+        "holder": "Boston Public Library",
+        "license": ""
+      }
+    },
+    "type": {
+      "name": "digitization",
+      "identifier": "https://www.wikidata.org/wiki/Q843958"
+    },
+    "date": "2021-09-18",
+    "place": {
+      "name": "Internet Archive scanning center, Cebu",
+      "geonames": "",
+      "lat": null,
+      "long": null
+    },
+    "actors": [
+      {
+        "name": "Internet Archive",
+        "task": {
+          "name": "",
+          "identifier": ""
+        },
+        "identifier": "https://www.wikidata.org/wiki/Q461"
+      }
+    ],
+    "techniques": [
+      {
+        "name": "",
+        "identifier": ""
+      }
+    ],
+    "equipment": [
+      {
+        "name": "Technics SL1200MK5",
+        "type": {
+          "name": "phonograph",
+          "identifier": "https://www.wikidata.org/wiki/Q116434"
+        },
+        "identifier": ""
+      },
+      {
+        "name": "Focusrite Scarlett 2i2",
+        "type": {
+          "name": "audio interface",
+          "identifier": "https://www.wikidata.org/wiki/Q83115456"
+        },
+        "identifier": ""
+      }
+    ],
+    "software": [
+      {
+        "name": "ArchiveCD",
+        "version": "2.2.57lp",
+        "identifier": ""
+      }
+    ],
+    "procedure": {
+      "name": "Internet Archive LP digitization workflow",
+      "identifier": ""
+    },
+    "report": {
+      "name": "Internet Archive item record for Bela Bartok Plays Bartok",
+      "identifier": "https://archive.org/details/lp_bela-bartok-plays-bartok_bla-bartok"
+    },
+    "note": "Signal chain: Technics SL1200MK5 turntable + Audio-Technica AT95e cartridge > Radio Design Labs EZ-PH1 phono preamp > Focusrite Scarlett 2i2. Source: https://archive.org/details/lp_bela-bartok-plays-bartok_bla-bartok"
+  }
+}

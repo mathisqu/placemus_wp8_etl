@@ -1,0 +1,238 @@
+<?xml-model href="https://music-encoding.org/schema/5.1/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.1" xml:id="g9i6f9n6i3s0">
+    <meiHead>
+        <fileDesc>
+            <titleStmt>
+                <title type="main">Amor da che convien</title>
+                <title type="Alternative">I-PESvi 5-37_6</title>
+                <title type="desc"/>
+                <title type="subtitle">A Digital Edition</title>
+                <composer>
+                    <persName>Marchetto</persName>
+                </composer>
+                <respStmt>
+                    <persName xml:id="AA" role="encoder" auth="Orcid"
+                        auth.uri="https://orcid.org/0009-0004-9844-9662">Ailin Arjmand</persName>
+                    <corpName>
+                        <name>Centre national de la recherche scientifique</name>
+                        <corpName>
+                            <name>RicercarLab</name>
+                            <address>
+                                <street>59 rue Néricault Destouches</street>
+                                <postBox>BP12050</postBox>
+                                <postCode>37020</postCode>
+                                <settlement>Tours</settlement>
+                                <country>France</country>
+                            </address>
+                        </corpName>
+                    </corpName>
+                </respStmt>
+                <funder>
+                    <corpName>Biblissima+</corpName>
+                    <corpName auth="ROR" auth.uri="https://ror.org/03cv31q28">Centre d'études
+                        supérieures de la Renaissance</corpName>
+                </funder>
+            </titleStmt>
+            <pubStmt>
+                <availability>© 2024 RicercarLab</availability>
+            </pubStmt>
+            <sourceDesc>
+                <source recordtype="d">
+                    <bibl>
+                        <physLoc>
+                            <repository>
+                                <corpName>Pesaro-Villa Imperiale-Archivio Albani</corpName>
+                            </repository>
+                        </physLoc>
+                        <title type="alternative">Amor da che convien</title>
+                        <locus label="folio" from="10v" to="12r">10v-12r</locus>
+                        <biblScope>
+                            <num label="workposition">6</num>
+                        </biblScope>
+                    </bibl>
+                </source>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <appInfo>
+                <head>
+                    <persName xml:id="ReSe" role="Developer">Reza Seyedi</persName>
+                    <persName xml:id="AA" role="Collaborator" auth="Orcid"
+                        auth.uri="https://orcid.org/0009-0004-9844-9662">Ailin Arjmand</persName>
+                </head>
+                <application isodate="2024-12-3" version="0.1" xml:id="ReTab">
+                    <name>ReTab</name>
+                </application>
+            </appInfo>
+            <projectDesc>
+                <head>RicercarLab research project</head>
+                <p>Tablature Albani-Biblissima+</p>
+            </projectDesc>
+        </encodingDesc>
+        <workList>
+            <work>
+                <title type="main">Amor da che convien</title>
+                <composer>
+                    <persName>Marchetto</persName>
+                </composer>
+                <creation>
+                    <date notbefore="1580" notafter="1640" cert="low">1580-1640</date>
+                    <settlement>Pesaro</settlement>
+                    <country>Italy</country>
+                </creation>
+                <classification>
+                    <termList>
+                        <term label="genre">Frottola</term>
+                    </termList>
+                </classification>
+                <relationList>
+                    <relation rel="isPartOf" target="Ricercar Id Work (url)"/>
+                </relationList>
+            </work>
+        </workList>
+    </meiHead>
+    <music>
+        <body>
+            <mdiv>
+                <score>
+                    <scoreDef>
+                        <staffGrp>
+
+                            <staffDef n="1" lines="5">
+                                <clef shape="C" line="2"/>
+                                <keySig sig="0" mode="major"/>
+                                <meterSig count="2" unit="2" sym="cut"/>
+                            </staffDef>
+
+                            <staffDef n="2" lines="6" notationtype="tab.lute.italian">
+                                <tuning>
+                                    <course n="1" pname="d" oct="4"/>
+                                    <course n="2" pname="a" oct="3"/>
+                                    <course n="3" pname="e" oct="3"/>
+                                    <course n="4" pname="c" oct="3"/>
+                                    <course n="5" pname="g" oct="2"/>
+                                    <course n="6" pname="d" oct="2"/>
+                                </tuning>
+                            </staffDef>
+                        </staffGrp>
+                    </scoreDef>
+                    <section n="1">
+                        <measure xml:id="u8j1z6l9j6u1" n="1">
+                            <staff xml:id="m1s1" n="1">
+                                <layer xml:id="m1s1l1" n="1">
+                                    <rest xml:id="rtrk1t2" dur="1"/>
+                                    <note xml:id="n1i1exei" dur="1" pname="d" oct="4"/>
+                                </layer>
+                            </staff>
+                            <staff n="2">
+                                <layer n="2" xml:id="g6k3x1m2i8z9">
+                                    <tabGrp dur="1">
+                                        <tabDurSym/>
+                                        <note tab.course="1" tab.fret="0" xml:id="w0f3j0g3r2n9"/>
+                                    </tabGrp>
+                                    <tabGrp dur="1">
+                                        <note tab.course="1" tab.fret="0" xml:id="p6t3g3i8p3h2"/>
+                                    </tabGrp>
+                                </layer>
+                            </staff>
+                        </measure>
+                        <measure xml:id="y4d0c9f9n2q0" n="2">
+                            <staff xml:id="m2s1" n="1">
+                                <layer xml:id="m2s1l1" n="1">
+                                    <note xml:id="n13xzinl" dots="1" dur="1" pname="a" oct="4"/>
+                                    <note xml:id="n5sygxv" dur="2" pname="g" oct="4"/>
+                                </layer>
+                            </staff>
+                            <staff n="2">
+                                <layer n="1" xml:id="c9m4m3g6x7x7">
+                                    <tabGrp dur="1">
+                                        <tabDurSym/>
+                                        <note tab.course="1" tab.fret="3" xml:id="e5l1s6r1i8u9"/>
+                                    </tabGrp>
+                                    <tabGrp dur="2">
+                                        <tabDurSym/>
+                                        <note tab.course="1" tab.fret="3" xml:id="w3n9c0y0e1u5"/>
+                                    </tabGrp>
+                                    <tabGrp dur="2">
+                                        <note tab.course="1" tab.fret="2" xml:id="w1y9r2z3d2d9"/>
+                                    </tabGrp>
+                                </layer>
+                            </staff>
+                        </measure>
+                        <measure xml:id="q1p9f6w9w4n2" n="3">
+                            <staff xml:id="m3s1" n="1">
+                                <layer xml:id="m3s1l1" n="1">
+                                    <note xml:id="n29xkss" dur="1" pname="f" oct="4"/>
+                                    <note xml:id="n1fll07" dur="1" pname="e" oct="4"/>
+                                </layer>
+                            </staff>
+                            <staff n="2">
+                                <layer n="1" xml:id="d6y3a8d5a2x0">
+                                    <tabGrp dur="1">
+                                        <tabDurSym/>
+                                        <note tab.course="1" tab.fret="0" xml:id="w5t1x9c5u2i5"/>
+                                    </tabGrp>
+                                    <tabGrp dur="2">
+                                        <tabDurSym/>
+                                        <note tab.course="2" tab.fret="4" xml:id="s1t3w7q3w2p5"/>
+                                    </tabGrp>
+                                    <tabGrp dur="2">
+                                        <note tab.course="1" tab.fret="0" xml:id="w6q2r0l2y9u1"/>
+                                    </tabGrp>
+                                </layer>
+                            </staff>
+                        </measure>
+                        <measure xml:id="s5v4v8s2p3j4" n="4">
+                            <staff xml:id="m4s1" n="1">
+                                <layer xml:id="m4s1l1" n="1">
+                                    <note xml:id="n10svoxg" dur="1" pname="g" oct="4"/>
+                                    <note xml:id="n1d3czqv" dur="2" pname="f" oct="4"/>
+                                    <note xml:id="nb2bsre" dur="2" pname="e" oct="4"/>
+                                </layer>
+                            </staff>
+                            <staff n="2">
+                                <layer n="1" xml:id="m9k4c3m1p0l4">
+                                    <tabGrp dur="1">
+                                        <tabDurSym/>
+                                        <note tab.course="1" tab.fret="2" xml:id="r7a2v5t6x8q5"/>
+                                    </tabGrp>
+                                    <tabGrp dur="2">
+                                        <tabDurSym/>
+                                        <note tab.course="1" tab.fret="0" xml:id="f5y0i6h2y0b2"/>
+                                    </tabGrp>
+                                    <tabGrp dur="2">
+                                        <note tab.course="2" tab.fret="3" xml:id="s4x0r2v7o5y4"/>
+                                    </tabGrp>
+                                </layer>
+                            </staff>
+                        </measure>
+                        <measure xml:id="y5a7m0k2e7z1" n="5">
+                            <staff xml:id="m5s1" n="1">
+                                <layer xml:id="m5s1l1" n="1">
+                                    <note xml:id="n9e9ez6" dur="1" pname="d" oct="4"/>
+                                    <note xml:id="nydfivl" dur="1" pname="e" oct="4"/>
+                                </layer>
+                            </staff>
+                            <staff n="2">
+                                <layer n="1" xml:id="o8g6l9p4y2e1">
+                                    <tabGrp dur="2">
+                                        <tabDurSym/>
+                                        <note tab.course="2" tab.fret="2" xml:id="a4g6t3u3h8z5"/>
+                                    </tabGrp>
+                                    <tabGrp dur="1">
+                                        <tabDurSym/>
+                                        <note tab.course="1" tab.fret="0" xml:id="s7o3i9v2y8c3"/>
+                                    </tabGrp>
+                                    <tabGrp dur="2">
+                                        <tabDurSym/>
+                                        <note tab.course="2" tab.fret="4" xml:id="o8f4f4x7j4z9"/>
+                                    </tabGrp>
+                                </layer>
+                            </staff>
+                        </measure>
+                    </section>
+                </score>
+            </mdiv>
+        </body>
+    </music>
+</mei>

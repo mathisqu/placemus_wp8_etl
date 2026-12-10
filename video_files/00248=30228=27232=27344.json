@@ -1,0 +1,159 @@
+{
+  "team": {
+    "name": "Hangvető",
+    "identifier": "https://www.hangveto.hu/"
+  },
+  "workflow": {
+    "name": "WP7 Audiovisual Recording Guidelines",
+    "identifier": ""
+  },
+  "score": {
+    "title": "",
+    "date": "",
+    "place": {
+      "name": "",
+      "type": {
+        "name": "",
+        "identifier": ""
+      },
+      "use": {
+        "name": "",
+        "identifier": ""
+      },
+      "identifier": "",
+      "geonames": "",
+      "lat": null,
+      "long": null
+    },
+    "actors": [
+      {
+        "name": "",
+        "task": {
+          "name": "",
+          "identifier": ""
+        },
+        "identifier": ""
+      }
+    ],
+    "identifier": "",
+    "edition": {
+      "name": "",
+      "type": {
+        "name": "",
+        "identifier": ""
+      },
+      "catalog_number": "",
+      "date": "",
+      "place": {
+        "name": "",
+        "geonames": "",
+        "lat": null,
+        "long": null
+      },
+      "actors": [
+        {
+          "name": "",
+          "task": {
+            "name": "",
+            "identifier": ""
+          },
+          "identifier": ""
+        }
+      ]
+    }
+  },
+  "performance": {
+    "title": "",
+    "date": "2020-11-03",
+    "place": {
+      "name": "Test auditorium",
+      "type": {
+        "name": "auditorium",
+        "identifier": "https://www.wikidata.org/wiki/Q230752"
+      },
+      "use": {
+        "name": "",
+        "identifier": ""
+      },
+      "identifier": "",
+      "geonames": "https://sws.geonames.org/2988507/",
+      "lat": 48.8566,
+      "long": 2.3522
+    },
+    "actors": [
+      {
+        "name": "Test performer G",
+        "identifier": "",
+        "instrument": {
+          "type": {
+            "name": "cello",
+            "identifier": "https://www.wikidata.org/wiki/Q8371"
+          },
+          "name": "",
+          "identifier": ""
+        }
+      }
+    ]
+  },
+  "recording": {
+    "title": "Test recording title – video",
+    "type": "live",
+    "date": "2020-11-03",
+    "place": {
+      "name": "Test auditorium",
+      "type": {
+        "name": "auditorium",
+        "identifier": "https://www.wikidata.org/wiki/Q230752"
+      },
+      "use": {
+        "name": "",
+        "identifier": ""
+      },
+      "identifier": "",
+      "geonames": "https://sws.geonames.org/2988507/",
+      "lat": 48.8566,
+      "long": 2.3522
+    },
+    "actors": [
+      {
+        "name": "Test video director",
+        "task": {
+          "name": "",
+          "identifier": ""
+        },
+        "identifier": ""
+      }
+    ],
+    "rights": {
+      "holder": "Test production company",
+      "license": "CC BY-NC 3.0"
+    },
+    "identifier": "",
+    "file_number": "00248=30228=27232=27344",
+    "edition": {
+      "name": "",
+      "type": {
+        "name": "digital media",
+        "identifier": "https://www.wikidata.org/wiki/Q1076968"
+      },
+      "catalog_number": "",
+      "date": "2021-01-15",
+      "place": {
+        "name": "",
+        "geonames": "",
+        "lat": null,
+        "long": null
+      },
+      "actors": [
+        {
+          "name": "Test production company",
+          "task": {
+            "name": "",
+            "identifier": ""
+          },
+          "identifier": ""
+        }
+      ]
+    }
+  }
+}

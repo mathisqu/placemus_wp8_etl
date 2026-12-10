@@ -1,0 +1,286 @@
+{
+  "team": {
+    "name": "Hangvető",
+    "identifier": "https://www.hangveto.hu/"
+  },
+  "workflow": {
+    "name": "WP7 Audiovisual Recording Guidelines",
+    "identifier": ""
+  },
+  "score": {
+    "title": "",
+    "date": "",
+    "place": {
+      "name": "",
+      "type": {
+        "name": "",
+        "identifier": ""
+      },
+      "use": {
+        "name": "",
+        "identifier": ""
+      },
+      "identifier": "",
+      "geonames": "",
+      "lat": null,
+      "long": null
+    },
+    "actors": [
+      {
+        "name": "",
+        "task": {
+          "name": "",
+          "identifier": ""
+        },
+        "identifier": ""
+      }
+    ],
+    "identifier": "",
+    "edition": {
+      "name": "",
+      "type": {
+        "name": "",
+        "identifier": ""
+      },
+      "catalog_number": "",
+      "date": "",
+      "place": {
+        "name": "",
+        "geonames": "",
+        "lat": null,
+        "long": null
+      },
+      "actors": [
+        {
+          "name": "",
+          "task": {
+            "name": "",
+            "identifier": ""
+          },
+          "identifier": ""
+        }
+      ]
+    }
+  },
+  "performance": {
+    "title": "",
+    "date": "",
+    "place": {
+      "name": "",
+      "type": {
+        "name": "",
+        "identifier": ""
+      },
+      "use": {
+        "name": "",
+        "identifier": ""
+      },
+      "identifier": "",
+      "geonames": "",
+      "lat": null,
+      "long": null
+    },
+    "actors": [
+      {
+        "name": "",
+        "identifier": "",
+        "instrument": {
+          "type": {
+            "name": "",
+            "identifier": ""
+          },
+          "name": "",
+          "identifier": ""
+        }
+      }
+    ]
+  },
+  "recording": {
+    "title": "Interview about Bartók plays Bartók (test)",
+    "type": "",
+    "date": "2026-06-10",
+    "place": {
+      "name": "Bartók Archives, Budapest (test)",
+      "type": {
+        "name": "",
+        "identifier": ""
+      },
+      "use": {
+        "name": "",
+        "identifier": ""
+      },
+      "identifier": "",
+      "geonames": "https://sws.geonames.org/3054643/",
+      "lat": 47.4979,
+      "long": 19.0402
+    },
+    "actors": [
+      {
+        "name": "",
+        "task": {
+          "name": "",
+          "identifier": ""
+        },
+        "identifier": ""
+      }
+    ],
+    "rights": {
+      "holder": "PlaceMUS XR",
+      "license": "CC BY 4.0"
+    },
+    "identifier": "",
+    "file_number": "TEST-PMXR-INT-002",
+    "edition": {
+      "name": "Interview about Bartók plays Bartók (test)",
+      "type": {
+        "name": "digital media",
+        "identifier": "https://www.wikidata.org/wiki/Q1076968"
+      },
+      "catalog_number": "",
+      "date": "2026-07",
+      "place": {
+        "name": "",
+        "geonames": "",
+        "lat": null,
+        "long": null
+      },
+      "actors": [
+        {
+          "name": "",
+          "task": {
+            "name": "",
+            "identifier": ""
+          },
+          "identifier": ""
+        }
+      ]
+    }
+  },
+  "digitization": {
+    "carrier": {
+      "name": "",
+      "identifier": "",
+      "inventory_number": "",
+      "medium": {
+        "name": "",
+        "identifier": ""
+      },
+      "location": {
+        "name": "",
+        "geonames": "",
+        "lat": null,
+        "long": null
+      },
+      "rights": {
+        "holder": "",
+        "license": ""
+      }
+    },
+    "type": {
+      "name": "",
+      "identifier": ""
+    },
+    "date": "",
+    "place": {
+      "name": "",
+      "geonames": "",
+      "lat": null,
+      "long": null
+    },
+    "actors": [
+      {
+        "name": "",
+        "task": {
+          "name": "",
+          "identifier": ""
+        },
+        "identifier": ""
+      }
+    ],
+    "techniques": [
+      {
+        "name": "",
+        "identifier": ""
+      }
+    ],
+    "equipment": [
+      {
+        "name": "",
+        "type": {
+          "name": "",
+          "identifier": ""
+        },
+        "identifier": ""
+      }
+    ],
+    "software": [
+      {
+        "name": "",
+        "version": "",
+        "identifier": ""
+      }
+    ],
+    "procedure": {
+      "name": "",
+      "identifier": ""
+    },
+    "report": {
+      "name": "",
+      "identifier": ""
+    },
+    "note": ""
+  },
+  "interview": {
+    "type": {
+      "name": "",
+      "identifier": ""
+    },
+    "place": {
+      "name": "Bartók Archives, Budapest (test)",
+      "geonames": "https://sws.geonames.org/3054643/",
+      "lat": 47.4979,
+      "long": 19.0402
+    },
+    "interviewers": [
+      {
+        "name": "Test interviewer",
+        "identifier": ""
+      }
+    ],
+    "interviewees": [
+      {
+        "name": "Test Bartók specialist",
+        "identifier": ""
+      }
+    ],
+    "subjects": [
+      {
+        "category": "reference",
+        "name": "Bela Bartok Plays Bartok, side A (recording)",
+        "identifier": "http://placemus.eu/expression/audio/lp_bela-bartok-plays-bartok_bla-bartok_disc1side1",
+        "type": {
+          "name": "",
+          "identifier": ""
+        },
+        "use": {
+          "name": "",
+          "identifier": ""
+        }
+      },
+      {
+        "category": "reference",
+        "name": "Petite Suite, copy used by Béla Bartók",
+        "identifier": "http://placemus.eu/item/score/lp_bela-bartok-plays-bartok_bla-bartok_disc1side1",
+        "type": {
+          "name": "",
+          "identifier": ""
+        },
+        "use": {
+          "name": "",
+          "identifier": ""
+        }
+      }
+    ],
+    "note": "Test interview: a specialist comments on Bartók's 1941 recording of the Petite Suite and on his copy of the score."
+  }
+}

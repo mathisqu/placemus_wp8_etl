@@ -1,0 +1,255 @@
+{
+  "team": {
+    "name": "Hangvető",
+    "identifier": "https://www.hangveto.hu/"
+  },
+  "workflow": {
+    "name": "D7.1 Spatial-acoustic acquisition protocols and data",
+    "identifier": ""
+  },
+  "object": {
+    "category": "building",
+    "name": "Tyniec Abbey",
+    "identifier": "",
+    "inventory_number": "TEST-INV-001",
+    "type": {
+      "name": "church building",
+      "identifier": "https://www.wikidata.org/wiki/Q16970"
+    },
+    "use": {
+      "name": "concert hall",
+      "identifier": "https://www.wikidata.org/wiki/Q1060829"
+    },
+    "note": "Test data",
+    "materials": [
+      {
+        "name": "limestone",
+        "identifier": "https://www.wikidata.org/wiki/Q23757"
+      }
+    ],
+    "dimensions": [
+      {
+        "type": {
+          "name": "height",
+          "identifier": "https://www.wikidata.org/wiki/Q208826"
+        },
+        "value": 18.5,
+        "unit": {
+          "name": "metre",
+          "identifier": "https://www.wikidata.org/wiki/Q11573"
+        }
+      }
+    ],
+    "location": {
+      "name": "Tyniec",
+      "geonames": "https://sws.geonames.org/3094802/",
+      "lat": 50.0189,
+      "long": 19.8022
+    },
+    "part_of": {
+      "category": "",
+      "name": "",
+      "type": {
+        "name": "",
+        "identifier": ""
+      },
+      "identifier": ""
+    },
+    "production": {
+      "date": "1044",
+      "place": {
+        "name": "",
+        "geonames": ""
+      },
+      "actors": [
+        {
+          "name": "",
+          "task": {
+            "name": "",
+            "identifier": ""
+          },
+          "identifier": ""
+        }
+      ]
+    }
+  },
+  "rights": {
+    "holder": "Test institution",
+    "license": "CC BY 4.0"
+  },
+  "acquisition": {
+    "date": "",
+    "place": {
+      "name": "Tyniec",
+      "geonames": "https://sws.geonames.org/3094802/",
+      "lat": 50.0189,
+      "long": 19.8022
+    },
+    "actors": [
+      {
+        "name": "Test photographer A",
+        "task": {
+          "name": "",
+          "identifier": ""
+        },
+        "identifier": ""
+      },
+      {
+        "name": "Test coordinator B",
+        "task": {
+          "name": "project management",
+          "identifier": "https://www.wikidata.org/wiki/Q179012"
+        },
+        "identifier": ""
+      }
+    ],
+    "techniques": [
+      {
+        "name": "360 photography",
+        "identifier": "https://www.wikidata.org/wiki/Q7370283"
+      }
+    ],
+    "equipment": [
+      {
+        "name": "",
+        "type": {
+          "name": "",
+          "identifier": ""
+        },
+        "identifier": ""
+      }
+    ],
+    "software": [
+      {
+        "name": "",
+        "version": "",
+        "identifier": ""
+      }
+    ],
+    "procedure": {
+      "name": "Test acquisition plan",
+      "identifier": ""
+    },
+    "report": {
+      "name": "Test setup and acquisition report",
+      "identifier": ""
+    },
+    "note": "Test data"
+  },
+  "photos": [
+    {
+      "file": "Tyniec_pano_B_fl.jpg",
+      "title": "Tyniec Abbey, panorama B (fl)",
+      "raw": [
+        {
+          "title": "IMG_20260421_152035_00_023.insp",
+          "identifier": "https://example.org/raw/IMG_20260421_152035_00_023.insp"
+        }
+      ],
+      "processing": {
+        "date": "",
+        "actors": [
+          {
+            "name": "Test photographer A",
+            "identifier": ""
+          }
+        ],
+        "techniques": [
+          {
+            "name": "",
+            "identifier": ""
+          }
+        ],
+        "software": [
+          {
+            "name": "Insta360 Studio",
+            "version": "",
+            "identifier": ""
+          }
+        ],
+        "parameters": "",
+        "report": {
+          "name": "",
+          "identifier": ""
+        },
+        "note": ""
+      }
+    },
+    {
+      "file": "Tyniec_pano_B_ml.jpg",
+      "title": "Tyniec Abbey, panorama B (ml)",
+      "raw": [
+        {
+          "title": "IMG_20260421_151816_00_021.insp",
+          "identifier": ""
+        }
+      ],
+      "processing": {
+        "date": "",
+        "actors": [
+          {
+            "name": "Test photographer A",
+            "identifier": ""
+          }
+        ],
+        "techniques": [
+          {
+            "name": "",
+            "identifier": ""
+          }
+        ],
+        "software": [
+          {
+            "name": "Insta360 Studio",
+            "version": "",
+            "identifier": ""
+          }
+        ],
+        "parameters": "",
+        "report": {
+          "name": "",
+          "identifier": ""
+        },
+        "note": ""
+      }
+    },
+    {
+      "file": "Tyniec_pano_B_nl.jpg",
+      "title": "Tyniec Abbey, panorama B (nl)",
+      "raw": [
+        {
+          "title": "IMG_20260421_151717_00_019.insp",
+          "identifier": ""
+        }
+      ],
+      "processing": {
+        "date": "",
+        "actors": [
+          {
+            "name": "Test photographer A",
+            "identifier": ""
+          }
+        ],
+        "techniques": [
+          {
+            "name": "",
+            "identifier": ""
+          }
+        ],
+        "software": [
+          {
+            "name": "Insta360 Studio",
+            "version": "",
+            "identifier": ""
+          }
+        ],
+        "parameters": "",
+        "report": {
+          "name": "",
+          "identifier": ""
+        },
+        "note": ""
+      }
+    }
+  ]
+}

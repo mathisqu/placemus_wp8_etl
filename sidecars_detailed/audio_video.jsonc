@@ -1,0 +1,313 @@
+// Reference for the audio and video sidecar (read by audio_video_to_rdf.py)
+//
+// One sidecar per media file, in sound_files/ or video_files/, with the same name as the media file
+// and the extension .json (concert.flac -> concert.json). The same template serves audio and video.
+// To write a sidecar, copy the empty template sound_files/sidecar.json, not this file:
+// comments are not allowed in JSON.
+//
+// A media file is a music recording (fill performance, and score if the music was written down),
+// an interview (fill interview and leave performance empty), or both.
+//
+// Conventions
+//   REQUIRED               the script stops with an error when the field is empty
+//   optional               may stay empty: "" for text, null for numbers
+//   { name, identifier }   a concept from a vocabulary: fill both or neither;
+//                          identifier = its IRI (Wikidata, Getty AAT...)
+//   identifier             always a full IRI, starting with http:// or https://
+//   date                   YYYY, YYYY-MM or YYYY-MM-DD
+//   [ ... ]                a list: repeat the entry as often as needed, or leave the one empty entry
+//   place                  name is REQUIRED as soon as the place is filled; geonames = https://sws.geonames.org/<id>/;
+//                          lat and long in decimal degrees, given together
+//   place with type, use   fill type when the place is a building: the building is then described too.
+//                          type = the kind of building, e.g. church building; use = what it is used for, e.g. concert hall
+//                          (expected: the SHACL requires it). A use without a type is an error.
+{
+  "team": {                                   // optional: the team that carried out the study
+    "name": "",                               // REQUIRED when the block is filled
+    "identifier": ""                          // optional: IRI of the team (website, ROR...)
+  },
+  "workflow": {                               // optional: the project workflow or protocol this study follows
+    "name": "",                               // REQUIRED when the block is filled
+    "identifier": ""                          // optional
+  },
+
+  "score": {                                  // optional: the written music that was performed; only with a performance
+    "title": "",                              // REQUIRED when the block is filled
+    "date": "",                               // optional: when it was composed
+    "place": {                                // optional: where it was composed
+      "name": "",
+      "type": {                               // optional, see "place with type, use" above
+        "name": "",
+        "identifier": ""
+      },
+      "use": {
+        "name": "",
+        "identifier": ""
+      },
+      "identifier": "",                       // optional: IRI of the place
+      "geonames": "",
+      "lat": null,
+      "long": null
+    },
+    "actors": [                               // optional
+      {
+        "name": "",                           // an entry without a name is ignored
+        "task": {                             // optional, e.g. composer, lyricist
+          "name": "",
+          "identifier": ""
+        },
+        "identifier": ""                      // optional: IRI of the person (Wikidata, VIAF, ORCID...)
+      }
+    ],
+    "identifier": "",                         // optional: IRI of the work; otherwise built from the file name
+    "edition": {                              // optional: the published edition of the score
+      "name": "",                             // optional: title of the edition; score.title when empty
+      "type": {                               // optional, e.g. printed music
+        "name": "",
+        "identifier": ""
+      },
+      "catalog_number": "",                   // optional: publisher's number
+      "date": "",                             // optional
+      "place": {                              // optional
+        "name": "",
+        "geonames": "",
+        "lat": null,
+        "long": null
+      },
+      "actors": [                             // optional: same fields as score.actors
+        {
+          "name": "",
+          "task": {                           // e.g. publisher, editor
+            "name": "",
+            "identifier": ""
+          },
+          "identifier": ""
+        }
+      ]
+    }
+  },
+
+  "performance": {                            // the musical performance that was recorded; leave empty for an interview alone
+    "title": "",                              // optional: recording.title when empty
+    "date": "",                               // optional
+    "place": {                                // optional
+      "name": "",
+      "type": {                               // optional, see "place with type, use" above
+        "name": "",
+        "identifier": ""
+      },
+      "use": {
+        "name": "",
+        "identifier": ""
+      },
+      "identifier": "",
+      "geonames": "",
+      "lat": null,
+      "long": null
+    },
+    "actors": [                               // REQUIRED unless the file is an interview alone: at least one performer with a name
+      {
+        "name": "",                           // an entry without a name is ignored
+        "identifier": "",                     // optional
+        "instrument": {                       // optional: the instrument played
+          "type": {                           // REQUIRED when the block is filled, e.g. violin
+            "name": "",
+            "identifier": ""
+          },
+          "name": "",                         // optional: name of this particular instrument
+          "identifier": ""                    // optional: IRI of this instrument
+        }
+      }
+    ],
+    "score_copy": {                           // optional: the copy of the score the musicians played from; needs score.edition
+      "name": "",                             // REQUIRED when the block is filled
+      "identifier": "",                       // optional
+      "inventory_number": "",                 // optional: number given by the holding institution
+      "location": {                           // optional: where the copy is kept
+        "name": "",
+        "geonames": "",
+        "lat": null,
+        "long": null
+      }
+    }
+  },
+
+  "recording": {                              // REQUIRED: the recording held in the media file
+    "title": "",                              // REQUIRED
+    "type": "",                               // optional, one of: studio | live
+    "date": "",                               // optional
+    "place": {                                // optional
+      "name": "",
+      "type": {                               // optional, see "place with type, use" above
+        "name": "",
+        "identifier": ""
+      },
+      "use": {
+        "name": "",
+        "identifier": ""
+      },
+      "identifier": "",
+      "geonames": "",
+      "lat": null,
+      "long": null
+    },
+    "actors": [                               // optional
+      {
+        "name": "",
+        "task": {                             // optional, e.g. sound engineer, producer
+          "name": "",
+          "identifier": ""
+        },
+        "identifier": ""
+      }
+    ],
+    "rights": {                               // optional: applies to the media file
+      "holder": "",                           // text: name of the rights holder
+      "license": ""                           // text, e.g. CC BY 4.0
+    },
+    "identifier": "",                         // optional: IRI of the recording; otherwise built from the file name
+    "file_number": "",                        // optional: number or code of the media file in its collection
+    "edition": {                              // optional: the published release of the recording
+      "name": "",                             // optional: title of the release; recording.title when empty
+      "type": {                               // optional: physical form of the release, e.g. LP record, compact disc
+        "name": "",
+        "identifier": ""
+      },
+      "catalog_number": "",                   // optional: label's catalogue number
+      "date": "",                             // optional
+      "place": {                              // optional
+        "name": "",
+        "geonames": "",
+        "lat": null,
+        "long": null
+      },
+      "actors": [                             // optional
+        {
+          "name": "",
+          "task": {                           // e.g. record label, publisher
+            "name": "",
+            "identifier": ""
+          },
+          "identifier": ""
+        }
+      ]
+    }
+  },
+
+  "digitization": {                           // optional: when the media file was digitized from a physical carrier
+    "carrier": {                              // the digitized carrier (disc, tape...)
+      "name": "",                             // REQUIRED when the digitization block is filled
+      "identifier": "",                       // optional: IRI of the carrier
+      "inventory_number": "",                 // optional: number given by the holding institution
+      "medium": {                             // optional, e.g. vinyl record, audio cassette
+        "name": "",
+        "identifier": ""
+      },
+      "location": {                           // optional: where the carrier is kept
+        "name": "",
+        "geonames": "",
+        "lat": null,
+        "long": null
+      },
+      "rights": {                             // optional: applies to the carrier
+        "holder": "",
+        "license": ""
+      }
+    },
+    "type": {                                 // optional: kind of digitization, e.g. analog-to-digital conversion
+      "name": "",
+      "identifier": ""
+    },
+    "date": "",                               // optional
+    "place": {                                // optional: where the digitization took place
+      "name": "",
+      "geonames": "",
+      "lat": null,
+      "long": null
+    },
+    "actors": [                               // optional
+      {
+        "name": "",
+        "task": {                             // e.g. digitization operator
+          "name": "",
+          "identifier": ""
+        },
+        "identifier": ""
+      }
+    ],
+    "techniques": [                           // optional
+      {
+        "name": "",
+        "identifier": ""
+      }
+    ],
+    "equipment": [                            // optional: the devices used
+      {
+        "name": "",                           // REQUIRED when the entry is filled, e.g. the model of the turntable
+        "type": {                             // REQUIRED when the entry is filled, e.g. turntable
+          "name": "",
+          "identifier": ""
+        },
+        "identifier": ""                      // optional: IRI of this device
+      }
+    ],
+    "software": [                             // optional
+      {
+        "name": "",                           // REQUIRED when the entry is filled
+        "version": "",                        // optional
+        "identifier": ""                      // optional
+      }
+    ],
+    "procedure": {                            // optional: the protocol followed for this digitization
+      "name": "",                             // REQUIRED when the block is filled
+      "identifier": ""                        // optional
+    },
+    "report": {                               // optional: a document describing the digitization
+      "name": "",                             // REQUIRED when the block is filled
+      "identifier": ""                        // optional
+    },
+    "note": ""                                // optional
+  },
+
+  "interview": {                              // optional: when the media file is (or holds) an interview
+    "type": {                                 // optional, e.g. semi-structured interview
+      "name": "",
+      "identifier": ""
+    },
+    "place": {                                // optional
+      "name": "",
+      "geonames": "",
+      "lat": null,
+      "long": null
+    },
+    "interviewers": [                         // REQUIRED when the block is filled: at least one with a name
+      {
+        "name": "",
+        "identifier": ""                      // optional
+      }
+    ],
+    "interviewees": [                         // REQUIRED when the block is filled: at least one with a name
+      {
+        "name": "",
+        "identifier": ""                      // optional
+      }
+    ],
+    "subjects": [                             // REQUIRED when the block is filled: what the interview is about
+      {
+        "category": "",                       // REQUIRED, one of: building | instrument | reference
+                                              //   reference = an object already described elsewhere, given by its IRI
+        "name": "",                           // REQUIRED
+        "identifier": "",                     // building, instrument: optional; reference: REQUIRED, the IRI of the object
+        "type": {                             // building, instrument: REQUIRED, e.g. church building, organ; reference: leave empty
+          "name": "",
+          "identifier": ""
+        },
+        "use": {                              // building: expected (the SHACL requires it), e.g. concert hall;
+          "name": "",                         //   instrument, reference: leave empty (error otherwise)
+          "identifier": ""
+        }
+      }
+    ],
+    "note": ""                                // optional
+  }
+}

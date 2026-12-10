@@ -1,0 +1,201 @@
+// Reference for the 360 photo sidecar (read by photo_3d_to_rdf.py)
+//
+// One folder per acquisition of one object, inside 360_photos/. The folder holds the sidecar, named sidecar.json,
+// and the photos. To write a sidecar, copy the empty template 360_photos/sidecar.json, not this file:
+// comments are not allowed in JSON.
+//
+// Conventions
+//   REQUIRED               the script stops with an error when the field is empty
+//   optional               may stay empty: "" for text, null for numbers
+//   { name, identifier }   a concept from a vocabulary: fill both or neither;
+//                          identifier = its IRI (Wikidata, Getty AAT...)
+//   identifier             always a full IRI, starting with http:// or https://
+//   date                   YYYY, YYYY-MM or YYYY-MM-DD
+//   [ ... ]                a list: repeat the entry as often as needed, or leave the one empty entry
+{
+  "team": {                                   // optional: the team that carried out the study
+    "name": "",                               // REQUIRED when the block is filled
+    "identifier": ""                          // optional: IRI of the team (website, ROR...)
+  },
+  "workflow": {                               // optional: the project workflow or protocol this study follows
+    "name": "",                               // REQUIRED when the block is filled
+    "identifier": ""                          // optional
+  },
+
+  "object": {                                 // REQUIRED: the physical object that was digitized
+    "category": "",                           // REQUIRED, one of: instrument | building | building_part | physical_feature | site
+    "name": "",                               // REQUIRED: name of the object
+    "identifier": "",                         // optional: IRI of the object (e.g. Wikidata); otherwise built from category and name
+    "inventory_number": "",                   // optional: number given by the holding institution
+    "type": {                                 // REQUIRED: the precise type, e.g. bell tower, church building, piano.
+      "name": "",                             //   Never "building", "building part" or "musical instrument":
+      "identifier": ""                        //   the script adds them from the category
+    },
+    "use": {                                  // what the object is used for, e.g. concert hall
+      "name": "",                             
+      "identifier": ""                        
+    },
+    "note": "",                               // optional: free text
+    "materials": [                            // optional, not for a site
+      {
+        "name": "",                           // e.g. limestone
+        "identifier": ""
+      }
+    ],
+    "dimensions": [                           // optional, not for a site; when an entry is filled, all its fields are REQUIRED
+      {
+        "type": {                             // e.g. height
+          "name": "",
+          "identifier": ""
+        },
+        "value": null,                        // a number, e.g. 25
+        "unit": {                             // e.g. metre
+          "name": "",
+          "identifier": ""                    // a Wikidata IRI only: https://www.wikidata.org/wiki/Q...
+        }
+      }
+    ],
+    "location": {                             // optional: where the object is or was
+      "name": "",                             // REQUIRED when the block is filled
+      "geonames": "",                         // optional: https://sws.geonames.org/<id>/
+      "lat": null,                            // optional: decimal degrees; give lat and long together
+      "long": null
+    },
+    "part_of": {                              // optional: the larger whole the object belongs to
+                                              //   building       -> site
+                                              //   building_part  -> building or building_part
+                                              //   physical_feature -> site, building, building_part or physical_feature
+                                              //   instrument, site: leave empty (error otherwise)
+      "category": "",                         // REQUIRED when the block is filled
+      "name": "",                             // REQUIRED when the block is filled
+      "type": {                               // REQUIRED when the block is filled, same rule as object.type
+        "name": "",
+        "identifier": ""
+      },
+      "use": {                                // same rule as object.use (expected for a building or a building_part)
+        "name": "",
+        "identifier": ""
+      },
+      "identifier": ""                        // optional
+                                              // A part_of block accepts every field of object, including its own
+                                              // "part_of" (e.g. building part -> building -> site). Keep it short.
+    },
+    "production": {                           // optional: when, where and by whom the object was made
+      "date": "",
+      "place": {
+        "name": "",                           // REQUIRED when the place is filled
+        "geonames": ""                        // optional
+      },
+      "actors": [
+        {
+          "name": "",                         // an entry without a name is ignored
+          "task": {                           // optional: what this person did, e.g. architect
+            "name": "",
+            "identifier": ""
+          },
+          "identifier": ""                    // optional: IRI of the person (Wikidata, VIAF, ORCID...)
+        }
+      ]
+    }
+  },
+
+  "rights": {                                 // optional: applies to the photos of the folder
+    "holder": "",                             // text: name of the rights holder
+    "license": ""                             // text, e.g. CC BY 4.0
+  },
+
+  "acquisition": {                            // the digitization itself
+    "date": "",                               // optional: when empty, taken from the EXIF of the photos (first to last shot)
+    "place": {                                // optional: where the digitization took place (never taken from object.location)
+      "name": "",                             // REQUIRED when the place is filled
+      "geonames": "",
+      "lat": null,
+      "long": null
+    },
+    "actors": [                               // optional: same fields as production.actors
+      {
+        "name": "",
+        "task": {                             // e.g. photographer
+          "name": "",
+          "identifier": ""
+        },
+        "identifier": ""
+      }
+    ],
+    "techniques": [                           // optional, e.g. 360-degree photography
+      {
+        "name": "",
+        "identifier": ""
+      }
+    ],
+    "equipment": [                            // optional: the devices used; when empty, the cameras named in the EXIF are used
+      {
+        "name": "",                           // REQUIRED when the entry is filled, e.g. the model of the camera
+        "type": {                             // REQUIRED when the entry is filled, e.g. digital camera
+          "name": "",
+          "identifier": ""
+        },
+        "identifier": ""                      // optional: IRI of this device
+      }
+    ],
+    "software": [                             // optional
+      {
+        "name": "",                           // REQUIRED when the entry is filled
+        "version": "",                        // optional
+        "identifier": ""                      // optional
+      }
+    ],
+    "procedure": {                            // optional: the protocol followed for this acquisition
+      "name": "",                             // REQUIRED when the block is filled
+      "identifier": ""                        // optional
+    },
+    "report": {                               // optional: a document describing the acquisition
+      "name": "",                             // REQUIRED when the block is filled
+      "identifier": ""                        // optional
+    },
+    "note": ""                                // optional
+  },
+
+  "photos": [                                 // optional: describes some photos of the folder. Every image of the folder
+                                              // (.jpg, .jpeg, .png, .webp, .tif, .tiff) becomes a photo, listed here or not
+    {
+      "file": "",                             // REQUIRED when the entry is filled: name of an image of this folder
+      "title": "",                            // optional: without it, the photo is labelled by its file name
+      "raw": [                                // optional: the raw shots the panorama was made from, kept elsewhere
+        {
+          "title": "",                        // REQUIRED when the entry is filled
+          "identifier": ""                    // optional: IRI where the raw shot is kept; otherwise built from the title
+        }
+      ],
+      "processing": {                         // how the panorama was made from the raw shots, e.g. stitching
+                                              //   used as soon as raw or this block is filled; then actors is REQUIRED
+        "date": "",                           // optional
+        "actors": [                           // REQUIRED when the processing is used: at least one actor with a name
+          {
+            "name": "",
+            "identifier": ""                  // optional
+          }
+        ],
+        "techniques": [                       // optional, e.g. image stitching
+          {
+            "name": "",
+            "identifier": ""
+          }
+        ],
+        "software": [                         // optional
+          {
+            "name": "",                       // REQUIRED when the entry is filled
+            "version": "",                    // optional
+            "identifier": ""                  // optional
+          }
+        ],
+        "parameters": "",                     // optional: text describing the settings used
+        "report": {                           // optional: a document describing the processing
+          "name": "",                         // REQUIRED when the block is filled
+          "identifier": ""                    // optional
+        },
+        "note": ""                            // optional
+      }
+    }
+  ]
+}
